@@ -1,0 +1,1 @@
+vo slavu boga imperatora
